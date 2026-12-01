@@ -1,1 +1,1 @@
-print("I hate mummygit")
+print("I hate mummy")
