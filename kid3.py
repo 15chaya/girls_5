@@ -1,1 +1,1 @@
-print("I hate mummy")
+print("I love mummy")
