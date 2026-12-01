@@ -1,1 +1,1 @@
-print("hello lwde mummy")
+print("hello  mummy")
